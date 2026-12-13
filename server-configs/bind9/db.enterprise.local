@@ -1,0 +1,14 @@
+$TTL    604800
+@       IN      SOA     ns1.enterprise.local. admin.enterprise.local. (
+                              2         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      ns1.enterprise.local.
+@       IN      MX 10   mail.enterprise.local.
+ns1     IN      A       192.168.99.20
+web     IN      A       192.168.99.20
+mail    IN      A       192.168.99.20
+zabbix  IN      A       192.168.99.10

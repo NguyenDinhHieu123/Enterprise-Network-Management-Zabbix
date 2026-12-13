@@ -1,0 +1,21 @@
+# VMware / VirtualBox large disk and state files
+*.vmdk
+*.vmem
+*.vmss
+*.vmsd
+*.nvram
+*.ova
+*.ovf
+*.iso
+*.qcow2
+*.iol
+configs-devices/iol_devices/
+
+# GNS3 large project archive (>100MB GitHub limit - upload via GitHub Releases instead)
+*.gns3project
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
